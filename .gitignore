@@ -35,3 +35,6 @@ kotlin-js-store/
 
 # macOS
 .DS_Store
+
+# Keep Gradle wrapper jar despite *.jar rule
+!gradle/wrapper/gradle-wrapper.jar
